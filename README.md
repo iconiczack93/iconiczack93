@@ -4,6 +4,7 @@ Technical sourcer in San Francisco. I build the tools I wish existed for the job
 
 ### Public Projects
 
+- **[TaskbarTune](https://github.com/iconiczack93/TaskbarTune)**: Spotify controls in my Windows taskbar, with hover-to-expand controls, lyrics, queue, and multi-monitor dragging. A small app I use every day.
 - **[proofcard](https://github.com/iconiczack93/proofcard)**: Evidence-first GitHub proof-of-work reviewer for technical recruiting ([live](https://iconiczack93.github.io/proofcard/)). Inspects public repos against editable role rubrics, separates verified code signals from unknowns, and drafts grounded screen questions.
 - **[comet-mcp](https://github.com/iconiczack93/comet-mcp)**: Connects Claude Code to an already-running, already-logged-in Comet browser over Chrome DevTools Protocol, with an isolated minimized window so it doesn't touch my active tabs.
 - **[photon-gateway](https://github.com/iconiczack93/photon-gateway)**: Text my own Claude Code setup over iMessage from a small VPS, with scheduled nudges and image support.
